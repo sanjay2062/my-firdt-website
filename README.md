@@ -1,2 +1,2 @@
-# my-firdt-website
+# my-first-website
 enjoy it
